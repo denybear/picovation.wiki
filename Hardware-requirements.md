@@ -27,5 +27,6 @@ To make it easier to use:
 * PICO micro-USB plug is available from the outside, and can be connected to Novation Circuit groovebox MIDI USB input plug (via micro-USB male to USB type A female cable, then USB type A male to USB type B male cable).
 
 My finished project actually looks like this:   
+**OLD PHOTO, DO NOT TAKE INTO ACCOUNT!!!**   
 ![](https://github.com/denybear/midibeat/blob/main/pictures/Picture3.png)
  
