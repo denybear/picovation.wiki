@@ -1,6 +1,6 @@
 # picovation
 The goal of picovation is very simple: it allows Raspberry Pico to send MIDI commands to a groovebox at each press of a foot switch (or any button).   
-This project heavily relies on [rpicomidi](https://github.com/rppicomidi) work, and in particular on its [MIDI host driver for tinyUSB](https://github.com/rppicomidi/usb_midi_host) as an implementation example   
+This project heavily relies on [rpicomidi](https://github.com/rppicomidi) work, and in particular on its [MIDI host driver for tinyUSB](https://github.com/rppicomidi/usb_midi_host) which allows raspberry pico to become a USB MIDI host.   
 
 
 ## The problem
