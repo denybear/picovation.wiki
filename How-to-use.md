@@ -24,5 +24,5 @@ Working only when the TAP TEMPO functionality is ON (ie. pico provides external 
 
 
 # Demo
-Video available soon [on Youtube](https://youtu.be/8qJb-qsBC0I) 
+Video available [on Youtube](https://youtu.be/ybpVSSVFwrk) 
 
